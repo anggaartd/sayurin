@@ -1,0 +1,7 @@
+{
+  "name": "Sayurin - Segar & Berkualitas",
+  "description": "Platform jual beli sayuran dan bahan pokok UMKM dengan fitur manfaat produk bertenaga AI dan checkout WhatsApp.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

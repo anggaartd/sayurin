@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="45" fill="#10b981" stroke="#065f46" stroke-width="2"/>
+  
+  <!-- Main leaf shape -->
+  <path d="M30 60 Q50 30 70 60 Q50 80 30 60" fill="#065f46"/>
+  
+  <!-- Leaf stem -->
+  <path d="M45 25 Q50 15 55 25 Q50 35 45 25" fill="#065f46"/>
+  
+  <!-- Leaf veins -->
+  <path d="M35 55 Q50 40 65 55" stroke="#10b981" stroke-width="1.5" fill="none"/>
+  <path d="M40 50 Q50 45 60 50" stroke="#10b981" stroke-width="1" fill="none"/>
+  
+  <!-- Small accent dots -->
+  <circle cx="42" cy="52" r="1.5" fill="#34d399"/>
+  <circle cx="58" cy="52" r="1.5" fill="#34d399"/>
+  <circle cx="50" cy="48" r="1" fill="#6ee7b7"/>
+</svg>
